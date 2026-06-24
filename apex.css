@@ -1,0 +1,113 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+header h1 {
+  color: white;
+}
+.brand {
+  color: tomato;
+}
+header p {
+  color: grey;
+  text-align: center;
+  padding-top: 15px;
+}
+header {
+  padding-top: 25px;
+}
+#official-trailer h2 {
+  color: tomato;
+}
+#official-trailer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+}
+#official-trailer iframe {
+  border-radius: 15px;
+  width: 900px;
+  height: 380px;
+}
+#theme-song {
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+}
+#theme-song h2 {
+  color: tomato;
+}
+#theme-song audio {
+  width: 900px;
+}
+#exclusive-clip {
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+}
+#exclusive-clip {
+  color: tomato;
+}
+#gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+}
+#gallery h2 {
+  color: tomato;
+}
+#box-holder {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.box {
+  width: 250px;
+  height: 280px;
+  background-color: transparent;
+  border-radius: 20px;
+  border: grey 2px solid;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+.box.box-1 figcaption {
+  color: white;
+}
+.box.box-1 p {
+  color: grey;
+}
+.box.box-1 h4 {
+  color: white;
+}
+.box.box-2 figcaption,
+h4 {
+  color: white;
+}
+.box.box-2 p {
+  color: grey;
+}
+.box.box-3 figcaption,
+h4 {
+  color: white;
+}
+.box.box-3 p {
+  color: grey;
+}
+.box p {
+  padding: 0 0 10px 2px;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 35px 0;
+  padding: 40px 20px;
+}
